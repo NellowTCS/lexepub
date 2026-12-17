@@ -4,10 +4,10 @@ title: "Quick Start"
 description: "Get started parsing EPUB files with LexEpub"
 source: "https://nellowtcs.me/lexepub/docs/getting-started/quickstart/"
 path: /getting-started/quickstart/
-updated: 2026-12-08
+updated: 2026-12-17
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:54:00.739Z"
+  generated_at: "2026-12-17T06:49:01.119Z"
 ---
 ---
 title: "Quick Start"
